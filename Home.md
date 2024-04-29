@@ -1,4 +1,4 @@
-<img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/logo.png" width="250" alt="TrackMyStuff Logo">
+<img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/logo.png" width="200" alt="TrackMyStuff Logo">
 
 # About TrackMyStuff! 
 
@@ -10,6 +10,9 @@ The goal of the TrackMyStuff! web application is to streamline the management an
 
 
 # Contact Us
+
+<img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/trackerhackers.png" width="200" alt="TrackMyStuff Logo">
+
 
 ## Meet the Tracker Hackers Team
 

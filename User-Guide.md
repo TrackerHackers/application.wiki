@@ -14,14 +14,14 @@ Users can access the About page without logging in. It provides detailed instruc
 
 ## Sign Up
 
-If you do not yet have an account, you can register by clicking on "Login", then "Sign Up." When starting up, the site asks for an email and a password.
+If you do not yet have an account, you can register by clicking on "Login", then "Sign up." When starting up, the site asks for an email and a password.
 <p align="center">
   <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/signup.png" width="800" alt="signUp">
 </p> 
 
 ## Sign In
 
-Alternatively, click on "Login", then on "Sign In" to bring up the Sign In page. Here, users are prompted to enter their email and password to access the application.
+Alternatively, click on "Login", then on "Sign in" to bring up the Sign In page. Here, users are prompted to enter their email and password to access the application.
 <p align="center">
   <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/signin.png" width="800" alt="signIn">
 </p>

@@ -1,5 +1,7 @@
 ## Landing
 
+This user guide will walk you through the steps of using our office management web application to view, edit, and delete inventory.
+
 When you first bring up the web application, you will see the Landing page that provides a brief introduction to TrackMyStuff!. 
 <p align="center">
   <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/homepage.png" width="800" alt="Home Page">
@@ -56,6 +58,22 @@ After clicking on the Delete button (trashcan icon) associated with an item in y
 <p align="center">
   <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/delete.png" width="800" alt="delete">
 </p>
+
+### Security notes, caveats and disclaimers
+
+* User authentication: ensure strong, unique passwords
+* Keep the application and dependencies updated to patch security vulnerabilities
+* Implement role-based access controls to restrict unauthorized access
+* External dependencies: third-party libraries or services may have their own terms and conditions
+* Use case limitations: this software is designed for office management and may not be suitable for all use cases
+
+### Release license 
+
+TrackMyStuff! v1.0.0 was released on 4/23/2024 as a major update.  
+
+TrackMyStuff! is released under the MIT License.   
+
+
 
 
 

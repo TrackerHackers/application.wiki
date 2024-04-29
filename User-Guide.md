@@ -9,21 +9,21 @@ When you first bring up the web application, you will see the Landing page that 
 
 Users can access the About page without logging in. It provides detailed instructions on using TrackMyStuff! for office inventory management.
 <p align="center">
-  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/homepage.png" width="800" alt="Home Page">
+  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/about.png" width="800" alt="about">
 </p>
 
 ## Sign Up
 
 If you do not yet have an account, you can register by clicking on "Login", then "Sign Up." When starting up, the site asks for an email and a password.
 <p align="center">
-  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/homepage.png" width="800" alt="Home Page">
+  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/signup.png" width="800" alt="signUp">
 </p> 
 
 ## Sign In
 
 Alternatively, click on "Login", then on "Sign In" to bring up the Sign In page. Here, users are prompted to enter their email and password to access the application.
 <p align="center">
-  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/homepage.png" width="800" alt="Home Page">
+  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/signin.png" width="800" alt="signIn">
 </p>
 
 ## View Inventory 
@@ -34,21 +34,6 @@ Once you log in (either to an existing account or by creating a new one), the na
   <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/view-inventory1.png" width="800" alt="View">
 </p>
 
-## Edit Inventory
-
-After clicking on the Edit button (pencil icon) associated with an item, this page allows you to make changes to your inventory. You can update the item's name, description, quantity, rating and notes. After hitting the "Submit" button, users will be redirected to their View Inventory page to view their changes. 
-
-<p align="center">
-  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/edit-inventory1.png" width="800" alt="Edit">
-</p>
-
-## Delete Inventory
-
-After clicking on the Delete button (trashcan icon) associated with an item, this page allows you to delete an item. After hitting the "Delete" button, users will be redirected to their View Inventory page. Please review carefully before deleting, as this action cannot be undone.
-<p align="center">
-  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/homepage.png" width="800" alt="Home Page">
-</p>
-
 ## Add Inventory
 
 Clicking on the Add Inventory link allows you to add a new item to the application. Complete the form by providing details such as the item's name, description, quantity, rating, and any additional notes, then hit the "Submit" button.
@@ -56,5 +41,22 @@ Clicking on the Add Inventory link allows you to add a new item to the applicati
 <p align="center">
   <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/add-inventory1.png" width="800" alt="Add">
 </p>
+
+## Edit Inventory
+
+After clicking on the Edit button (pencil icon) associated with an item in your View Inventory page, this form allows you to make changes. You can update the item's name, description, quantity, rating and notes. After hitting the "Submit" button, users will be redirected to their View Inventory page to view their changes. 
+
+<p align="center">
+  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/edit-inventory1.png" width="800" alt="Edit">
+</p>
+
+## Delete Inventory
+
+After clicking on the Delete button (trashcan icon) associated with an item in your View Inventory page, this form allows you to delete an item. After hitting the "Delete" button, users will be redirected to their View Inventory page. Please review carefully before deleting, as this action cannot be undone.
+<p align="center">
+  <img src="https://github.com/TrackerHackers/application/blob/main/app/public/images/delete.png" width="800" alt="delete">
+</p>
+
+
 
 
